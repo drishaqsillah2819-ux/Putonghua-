@@ -1,0 +1,6 @@
+{
+  "name": "Putonghua (普通话)",
+  "description": "Local-first Mandarin Chinese (Simplified) and English bilingual audio learning studio for reading, stroke order, flashcards, and speaking mastery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "Putonghua (普通话) — Mandarin & English Studio",
+  "short_name": "Putonghua",
+  "description": "Local-first Simplified Mandarin Chinese and English bilingual audio learning studio.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0f5c5c",
+  "background_color": "#f6f5f0",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
